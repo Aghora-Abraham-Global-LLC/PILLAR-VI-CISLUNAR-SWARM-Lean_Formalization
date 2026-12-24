@@ -1,0 +1,47 @@
+{
+  "title": "Autonomous Cislunar Astrodynamics, Swarm Navigation, Chronometric Geodesy, and Verified Flight Systems: Pillar VI v12.13 \u2014 Lean 4.36.0 Formalization",
+  "upload_type": "software",
+  "version": "12.13.0",
+  "publication_date": "2026-12-24",
+  "license": "CC-BY-4.0",
+  "description": "Mathlib-free Lean 4.36.0 KERNEL_ONLY formalization (133/133 theorems across 6 disjoint modules, prefix PillarVI.pillar_vi_f{1..6}_*: 86 NONE, 10 propext, 37 propext+Quot.sound; 0 sorry, 0 Classical.choice, 0 warnings, 0 forbidden tokens; lake env leanchecker replayed; 0 exact / 0 suffix overlap across 11 sibling Lean archives). PillarVI.lean SHA-256: 138d7977e2d7bb3ed357246251a27e42446455060eb1419f4fedfc12937ac5be. Bound to live Pillar VI v12.13-Quad-Ratified preprint (DOI: 10.5281/zenodo.25538598, published 2026-12-24; .tex SHA-256: 14811ae154e1f8790ce2d18cad6e958f85f4bc4baa1de8ed14e04ff8c44b4cad) and companion software (DOI: 10.5281/zenodo.25599114, v12.13.0, published 2026-12-24). Official Registry Seal (BDS-TMD13-REGISTRY-SEAL-V13.5): SEAL_REG_TMD13_PILLAR_VI_CISLUNAR_SWARM_8C8098BA41D5 (sealDigestSha256: 8c8098ba41d5c229c345c1b254a8395e97cbffd55c4cc4c831cbf5a8459d4060). Companion standalone module PillarVIExt.lean (28/28 KERNEL_ONLY: 0 none, 16 propext, 12 propext+Quot.sound; 0 warnings; leanchecker-replayed; 0 exact / 0 suffix overlap; SHA-256: 4244bf6d27ea0be90edfb73402721f044525960808013dcff5c985d28c289397): universal B_4 det/inverses & Squier unitarity, universal CRC-24Q odd/single-bit/burst<=24 detection, general d-regular MH & W^2 closure, rational L1-L3 Euler quintic uniqueness, and space-weather supermodularity.",
+  "creators": [
+    {
+      "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda",
+      "affiliation": "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC",
+      "orcid": "0009-0004-5288-3949"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "KERNEL_ONLY",
+    "cislunar astrodynamics",
+    "CR3BP",
+    "NRHO",
+    "Sagnac effect",
+    "Artin braids",
+    "CRC-24Q",
+    "TMD-Hash v13.0"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25538598",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.25599114",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25446698",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

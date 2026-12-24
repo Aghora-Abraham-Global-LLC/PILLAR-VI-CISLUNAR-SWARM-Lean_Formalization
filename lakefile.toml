@@ -1,0 +1,13 @@
+name = "pillar_vi_cislunar_swarm"
+defaultTargets = ["PillarVI"]
+
+[[lean_lib]]
+name = "PillarVI"
+
+[[lean_exe]]
+name = "pillar_vi_audit"
+root = "PillarVIAudit"
+supportInterpreter = true
+
+[[lean_lib]]
+name = "PillarVIExt"

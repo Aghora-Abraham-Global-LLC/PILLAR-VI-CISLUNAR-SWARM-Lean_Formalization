@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4.36.0 archive, cite the Pillar VI v12.13 monograph."
+title: "Autonomous Cislunar Astrodynamics, Swarm Navigation, Chronometric Geodesy, and Verified Flight Systems (v12.13-Quad-Ratified) — Lean 4.36.0 Archive"
+version: "12.13.0"
+date-released: "2026-12-24"
+license: CC-BY-4.0
+authors:
+  - family-names: "Ghulam-e-Shah-e-Unmani"
+    given-names: "Arya Arunachala Ananda"
+    orcid: "https://orcid.org/0009-0004-5288-3949"
+    affiliation: "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC"
+references:
+  - type: article
+    title: "Autonomous Cislunar Astrodynamics, Swarm Navigation, Chronometric Geodesy, and Verified Flight Systems (Pillar VI Definitive Version 12.13)"
+    doi: "10.5281/zenodo.25538598"
+  - type: software
+    title: "Autonomous Cislunar Astrodynamics, Swarm Navigation, Chronometric Geodesy, and Verified Flight Systems (v12.13.0 Companion Software Archive)"
+    doi: "10.5281/zenodo.25599114"

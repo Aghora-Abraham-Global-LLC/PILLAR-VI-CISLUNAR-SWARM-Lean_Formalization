@@ -1,0 +1,90 @@
+{
+  "archive": "PILLAR-VI-CISLUNAR-SWARM-Lean_Formalization",
+  "edition": "v12.13-Quad-Ratified",
+  "preprint_doi": "10.5281/zenodo.25538598",
+  "preprint_status": "LIVE",
+  "software_doi": "10.5281/zenodo.25599114",
+  "software_status": "LIVE",
+  "lean_doi": null,
+  "lean_status": "PENDING_ZENODO_DEPOSIT",
+  "tmd13_spec_doi": "10.5281/zenodo.25446698",
+  "registry_seal_id": "SEAL_REG_TMD13_PILLAR_VI_CISLUNAR_SWARM_8C8098BA41D5",
+  "registry_seal_status": "LIVE",
+  "manuscript_file": "PILLAR-VI-CISLUNAR-SWARM-v12.13-QUAD-RATIFIED.tex",
+  "manuscript_sha256": "14811ae154e1f8790ce2d18cad6e958f85f4bc4baa1de8ed14e04ff8c44b4cad",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "theorem_count": 133,
+  "axioms_none": 86,
+  "axioms_propext": 10,
+  "axioms_propext_quot": 37,
+  "disallowed_axioms": 0,
+  "warnings": 0,
+  "leanchecker_replayed": true,
+  "sibling_repos_checked": [
+    "PILLAR-V-APPLIED-AEROSPACE-Lean_Formalization",
+    "SPDE-V7-STOCHASTIC-FLUID-Lean_Formalization",
+    "applied-hodge-vol1",
+    "applied-hodge-vol2",
+    "applied-hodge-vol3",
+    "applied-hodge-vol4",
+    "automata-vol11",
+    "finite-dim-v11",
+    "hodge-vol2",
+    "hodge-vol3",
+    "hodge-vol4"
+  ],
+  "exact_overlaps": 0,
+  "suffix_overlaps": 0,
+  "github_checkout_action": "actions/checkout@v7",
+  "module_counts": {
+    "LagrangeEulerQuintic.lean": {
+      "total": 23,
+      "none": 19,
+      "propext": 0,
+      "propext_quot": 4
+    },
+    "JacobiCR3BP.lean": {
+      "total": 22,
+      "none": 9,
+      "propext": 1,
+      "propext_quot": 12
+    },
+    "MetropolisDoublyStochastic.lean": {
+      "total": 19,
+      "none": 10,
+      "propext": 2,
+      "propext_quot": 7
+    },
+    "SagnacSplitTimeSI.lean": {
+      "total": 25,
+      "none": 21,
+      "propext": 0,
+      "propext_quot": 4
+    },
+    "SpaceWeatherBounds.lean": {
+      "total": 18,
+      "none": 12,
+      "propext": 1,
+      "propext_quot": 5
+    },
+    "ArtinP4RelayCrc.lean": {
+      "total": 26,
+      "none": 15,
+      "propext": 6,
+      "propext_quot": 5
+    }
+  },
+  "companion_module": {
+    "file": "PillarVIExt.lean",
+    "theorem_count": 28,
+    "axioms_none": 0,
+    "axioms_propext": 16,
+    "axioms_propext_quot": 12,
+    "disallowed_axioms": 0,
+    "warnings": 0,
+    "leanchecker_replayed": true,
+    "exact_overlaps": 0,
+    "suffix_overlaps": 0,
+    "sha256": "4244bf6d27ea0be90edfb73402721f044525960808013dcff5c985d28c289397"
+  }
+}

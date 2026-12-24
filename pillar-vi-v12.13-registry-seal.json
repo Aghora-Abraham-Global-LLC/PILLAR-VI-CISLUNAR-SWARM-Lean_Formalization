@@ -1,0 +1,32 @@
+{
+  "sealId": "SEAL_REG_TMD13_PILLAR_VI_CISLUNAR_SWARM_8C8098BA41D5",
+  "paperId": "pillar-vi-cislunar-swarm",
+  "edition": "v12.13-Quad-Ratified",
+  "preprintDoi": "10.5281/zenodo.25538598",
+  "artifactFileName": "PILLAR-VI-CISLUNAR-SWARM-v12.13-QUAD-RATIFIED.tex",
+  "artifactSha256": "14811ae154e1f8790ce2d18cad6e958f85f4bc4baa1de8ed14e04ff8c44b4cad",
+  "token": "tmd13-ivc:3032094eae1b6771a7d16a6fdf8a971352d106cff58008750e460a65d69b9f64",
+  "chA_sha256": "331fccc404225fc7390ec372a39c2e02fd6bfccb10e8d71ba13da6d6c1781cd3",
+  "h106": "0x339d0c03c53b21015f02fa003e2",
+  "chB_f106": "0x2506ee7cce9b890c54f9963fa43",
+  "piDsa106": "0x0989301fbaf547d934bf66529d0",
+  "piKem106": "0x35ff9ae0ce6b2111546c5012f37",
+  "pi106": "0x033043a0e860a00a3ce90d8727b",
+  "witnessW106": "0x000000000000000544d44313357",
+  "manifestSha256": "df5e366b881bb86a121999db93ea795aa2505f6a89fe16e8e4a9984b72cdad7c",
+  "sealDigestSha256": "8c8098ba41d5c229c345c1b254a8395e97cbffd55c4cc4c831cbf5a8459d4060",
+  "sealEnvelope": {
+    "artifactSha256": "14811ae154e1f8790ce2d18cad6e958f85f4bc4baa1de8ed14e04ff8c44b4cad",
+    "authorOrcid": "0009-0004-5288-3949",
+    "directorate": "REGISTRY",
+    "edition": "v12.13-Quad-Ratified",
+    "manifestSchema": "BDS-TMD13-MANIFEST-V13.2",
+    "manifestSha256": "df5e366b881bb86a121999db93ea795aa2505f6a89fe16e8e4a9984b72cdad7c",
+    "paperId": "pillar-vi-cislunar-swarm",
+    "payloadSha256": "331fccc404225fc7390ec372a39c2e02fd6bfccb10e8d71ba13da6d6c1781cd3",
+    "preprintDoi": "10.5281/zenodo.25538598",
+    "sealSchema": "BDS-TMD13-REGISTRY-SEAL-V13.5",
+    "title": "Autonomous Cislunar Astrodynamics, Swarm Navigation, Chronometric Geodesy, and Verified Flight Systems",
+    "token": "tmd13-ivc:3032094eae1b6771a7d16a6fdf8a971352d106cff58008750e460a65d69b9f64"
+  }
+}
